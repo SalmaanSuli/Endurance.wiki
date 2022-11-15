@@ -18,7 +18,11 @@ or go to rules screen like wise,
 or view workouts or diet recommendations.
 
 
+![](https://shreddedgeeks.one/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-15-at-9.57.52-AM2.jpeg)
 
+![](https://shreddedgeeks.one/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-15-at-9.57.52-AM1.jpeg)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
@@ -42,10 +46,12 @@ From home page a user can choose add, update or delete rules and tasks as they w
 User can go to workout where they can choose the fitness goal and view workout suitable for the goal. The workouts of the picture of the target part , name of the workout as well as instructions on  how to perform the workout.
 
 
+![](https://shreddedgeeks.one/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-15-at-9.57.50-AM.jpeg)
+
+![](https://shreddedgeeks.one/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-15-at-9.57.50-AM1.jpeg)
 
 
-
-
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 Development View
 
@@ -58,7 +64,7 @@ The development view illustrates a system from a programmer's perspective and is
 The registration UI submits user registration through auth0 to the database. The database stores information and send feedback to the user and give them access to the log page
 The login UI through auth0 verifies the user credentials in the database. After successful verification, the user is given access to the app home page.
 
-
+![](https://shreddedgeeks.one/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-15-at-9.57.51-AM.jpeg)
 
 
 
@@ -76,7 +82,9 @@ The application server is comprised of three main pages ( Login page, Register p
 The DB server stores all the project’s data. It receives Firebase statements from the application server, executes them and returns them to the client to continue with its functions.
 
 
+![](https://shreddedgeeks.one/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-15-at-9.57.51-AM1.jpeg)
 
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
 
@@ -106,6 +114,7 @@ The user can view the diet recommendation which has the instruction about the pa
 
 
 
+![](https://shreddedgeeks.one/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-15-at-9.57.52-AM.jpeg)
 
 
 
